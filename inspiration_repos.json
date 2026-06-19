@@ -1,0 +1,37 @@
+[
+  {
+    "name": "MansoobeZahra/Hybrid-Movie-Recommendation-System",
+    "url": "https://github.com/MansoobeZahra/Hybrid-Movie-Recommendation-System",
+    "description": "A powerful hybrid movie recommendation engine combining Content-Based Filtering and Collaborative Filtering techniques using Python, Pandas, Scikit-learn, and Surprise libraries.",
+    "stars": 6,
+    "license": "NOASSERTION"
+  },
+  {
+    "name": "krishnapanjiyar/Intelligent-Movie-Recommendation-System",
+    "url": "https://github.com/krishnapanjiyar/Intelligent-Movie-Recommendation-System",
+    "description": "A hybrid recommendation engine built with Python, Pandas, Scikit-learn, and Flask, combining SVD matrix factorization and cosine similarity for personalized movie recommendations. Features include real-time REST API, LLM-powered natural language queries, evaluation with RMSE / Precision@k, optional Streamlit UI, and Docker + CI/CD support.",
+    "stars": 2,
+    "license": "NOASSERTION"
+  },
+  {
+    "name": "Mateorovere/Movie_Recomendation",
+    "url": "https://github.com/Mateorovere/Movie_Recomendation",
+    "description": "AI Movie Recommender: Discover your next favorite film! Machine learning system using hybrid filtering algorithms to suggest personalized movies. Built with Python, scikit-learn & Streamlit. Features: content-based recommendations, genre explorer, analytics dashboard, and 1000+ movie database.",
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "name": "Harshal-2004/Movie_Recommendation_System",
+    "url": "https://github.com/Harshal-2004/Movie_Recommendation_System",
+    "description": "\ud83c\udfac Movie Recommendation System using Flask, TMDB API & ML.  \ud83c\udfa5 Personalized movie recommender built with Flask & Python.  \ud83c\udf7f Hybrid recommendation engine with Flask, Scikit-learn & TMDB API.  \ud83c\udf9e\ufe0f Smart movie recommendation system powered by ML & TMDB API.",
+    "stars": 1,
+    "license": "NOASSERTION"
+  },
+  {
+    "name": "nothaziq/Movie-Recommendation-System",
+    "url": "https://github.com/nothaziq/Movie-Recommendation-System",
+    "description": "A Python-based Movie Recommendation System using hybrid filtering. It combines content-based similarity (genres, keywords, descriptions) with collaborative filtering (user\u2013item ratings) to suggest movies related to a user\u2019s chosen title. Built with Pandas, NumPy, and Scikit-learn.",
+    "stars": 1,
+    "license": "NOASSERTION"
+  }
+]
